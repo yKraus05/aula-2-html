@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+
+<body>
+    <h2>Calculadora básica</h2>
+    <form>
+        <label for="num1">Informe o 1º número</label>
+        <input id="num1" type="number"><br><br>
+        <label for="num2">Informe o 2º número</label>
+        <input id="num2" type="number"><br><br>
+        <button type="button" onclick="calcular('somar')">Somar</button>
+        <button type="button" onclick="calcular('dividir')">Dividir</button>
+        <button type="button" onclick="calcular('subtrair')">Subtração</button>
+        <button type="button" onclick="calcular('vezes')">Multiplicação</button>
+    </form>
+    <h4>Resultado:</h4>
+    <div id="resultado"></div>
+    <script>
+       function calcular(operacao){
+        //Anotações
+        let num1=parseFloat(document.getElementById('num1').value);
+        let num2=parseFloat(document.getElementById('num2').value);
+        //Realiza os calculos
+        switch(operacao){
+            case 'somar':
+                resultado = num1 + num2;
+                break;
+            case 'dividir':
+                if(num2!=0){
+                    resultado = num1 / num2;
+                }else{
+                    resultado="Não é possivel dividir um número por ZERO"
+                }
+                break;
+            case 'subtrair':
+                resultado = num1 - num2;
+                break;
+            case 'vezes':
+                resultado = num1 * num2;
+                break;
+        }
+        document.getElementById('resultado').textContent=resultado;
+       }
+    </script>
+</body>
+
+</html>
