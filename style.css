@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+}
+
+.calculator-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+input[type="number"] {
+    width: 200px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: center;
+    transition: border-color 0.3s;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+button {
+    width: 120px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:nth-of-type(1) {
+    background-color: #28a745; /* Somar */
+}
+
+button:nth-of-type(2) {
+    background-color: #dc3545; /* Dividir */
+}
+
+button:nth-of-type(3) {
+    background-color: #ffc107; /* Subtrair */
+}
+
+button:nth-of-type(4) {
+    background-color: #17a2b8; /* Multiplicar */
+}
+
+h4 {
+    color: #555;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+#resultado {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007bff;
+    min-height: 30px;
+}
